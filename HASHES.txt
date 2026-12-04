@@ -1,0 +1,10 @@
+Public hash ledger — contains SHA-256 values only, no content.
+Purpose: prove these files existed unchanged no later than the GitHub server push time of this commit.
+
+freeze sheet 08                    35ada95c372525fcd9b4231b1e05ef50962287d5a21fedbc1e05286e5c8aef01
+frozen file A (answer engine)      8eb82ecf988bf4d713b2ba57a7e704e24e6922fc3df7d5aa1884f8b8f4f5b6ab
+frozen file B (rule set)           81599e43e99e27d605f79164f0806991c20801faa7a2b300aa0d2bf276f77600
+frozen file C (race manager)       e1fb621eb367afcbe17a5341ceec41b6dd2deb9d176b31128747b34081287d33
+frozen file D (judge engine)       8e1a8bcde1f789fb9e193eedccd1022b31b9562d03eaa705ee06951840bd4821
+FREEZE_DAY                          2026-12-04
+private mirror commit (same sheet)  5e4f1e3
